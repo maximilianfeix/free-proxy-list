@@ -1,0 +1,81 @@
+{
+ "updated": "2026-12-01T01:08:10+00:00",
+ "total": 1121,
+ "by_type": {
+  "http": 268,
+  "socks4": 510,
+  "socks5": 343
+ },
+ "https": 675,
+ "elite": 1071,
+ "datacenter": 312,
+ "blocklisted": 634,
+ "stable": 33,
+ "sites": {
+  "google": 321,
+  "reddit": 263,
+  "amazon": 161,
+  "instagram": 254,
+  "tiktok": 136,
+  "discord": 394
+ },
+ "run_hours": 1,
+ "countries": {
+  "US": 207,
+  "ID": 76,
+  "VN": 71,
+  "CO": 69,
+  "RU": 45,
+  "BR": 45,
+  "CN": 34,
+  "IN": 33,
+  "NL": 28,
+  "ZW": 27,
+  "DE": 25,
+  "JP": 25,
+  "HK": 22,
+  "BD": 22,
+  "KH": 20
+ },
+ "median_latency": 1381,
+ "median_speed_kbps": 67,
+ "requires": {
+  "all.txt": [
+   "basic",
+   "confirm",
+   "content"
+  ],
+  "http.txt": [
+   "basic",
+   "confirm",
+   "content"
+  ],
+  "socks4.txt": [
+   "basic",
+   "confirm",
+   "content"
+  ],
+  "socks5.txt": [
+   "basic",
+   "confirm",
+   "content"
+  ],
+  "elite.txt": [
+   "basic",
+   "confirm",
+   "content"
+  ],
+  "stable.txt": [
+   "basic",
+   "confirm",
+   "content"
+  ],
+  "https.txt": [
+   "basic",
+   "confirm",
+   "content",
+   "https"
+  ]
+ },
+ "held_back": 172
+}
