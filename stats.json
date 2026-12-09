@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-09T15:32:08+00:00",
- "total": 458,
+ "updated": "2026-12-09T16:33:45+00:00",
+ "total": 487,
  "by_type": {
-  "http": 148,
-  "socks4": 195,
-  "socks5": 115
+  "http": 135,
+  "socks4": 201,
+  "socks5": 151
  },
- "https": 181,
- "elite": 412,
- "datacenter": 79,
- "blocklisted": 163,
- "stable": 13,
+ "https": 202,
+ "elite": 447,
+ "datacenter": 89,
+ "blocklisted": 178,
+ "stable": 15,
  "sites": {
-  "google": 60,
-  "reddit": 78,
-  "amazon": 49,
-  "instagram": 48,
-  "tiktok": 19,
-  "discord": 65
+  "google": 63,
+  "reddit": 84,
+  "amazon": 57,
+  "instagram": 69,
+  "tiktok": 34,
+  "discord": 87
  },
  "run_hours": 1,
  "countries": {
-  "US": 92,
-  "ID": 31,
+  "US": 94,
+  "ID": 43,
+  "IN": 30,
   "ZW": 27,
-  "BR": 23,
-  "CN": 16,
-  "IN": 16,
-  "RU": 15,
-  "HK": 12,
+  "RU": 23,
+  "CN": 22,
+  "NL": 14,
+  "BR": 14,
+  "SG": 12,
   "BD": 11,
-  "CM": 11,
-  "UA": 10,
   "KH": 10,
-  "VN": 10,
-  "PK": 8,
-  "NL": 7
+  "HK": 9,
+  "AR": 8,
+  "VN": 8,
+  "DE": 7
  },
- "median_latency": 1340,
- "median_speed_kbps": 74,
+ "median_latency": 1429,
+ "median_speed_kbps": 71,
  "requires": {
   "all.txt": [
    "basic",
@@ -77,5 +77,5 @@
    "https"
   ]
  },
- "held_back": 132
+ "held_back": 143
 }
